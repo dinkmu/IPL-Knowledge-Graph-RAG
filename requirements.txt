@@ -1,0 +1,8 @@
+langchain-community
+langchain-text-splitters
+langchain-openai
+python-dotenv
+langchain-neo4j
+networkx
+matplotlib
+beautifulsoup4

@@ -1,0 +1,9 @@
+services:
+  ipl-app:
+    build: .                      # build from the Dockerfile in this folder
+    image: ipl-kg-rag             # name of the image
+    ports:
+      - "8501:8501"               # computer port : container port
+    volumes:
+      - ./.env:/app/.env:ro       # share your settings, read-only
+    restart: unless-stopped       # start again after a crash or reboot

@@ -1,0 +1,581 @@
+{
+  "entities": [
+    {
+      "name": "Chennai Super Kings",
+      "type": "Team"
+    },
+    {
+      "name": "Ruturaj Gaikwad",
+      "type": "Person"
+    },
+    {
+      "name": "Zaheer Khan",
+      "type": "Person"
+    },
+    {
+      "name": "Chennai Super Kings Cricket Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "M. A. Chidambaram Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "2010",
+      "type": "Season"
+    },
+    {
+      "name": "2011",
+      "type": "Season"
+    },
+    {
+      "name": "2018",
+      "type": "Season"
+    },
+    {
+      "name": "2021",
+      "type": "Season"
+    },
+    {
+      "name": "2023",
+      "type": "Season"
+    },
+    {
+      "name": "Deccan Chargers",
+      "type": "Team"
+    },
+    {
+      "name": "2009",
+      "type": "Season"
+    },
+    {
+      "name": "Delhi Capitals",
+      "type": "Team"
+    },
+    {
+      "name": "KL Rahul",
+      "type": "Person"
+    },
+    {
+      "name": "Sourav Ganguly",
+      "type": "Person"
+    },
+    {
+      "name": "JSW GMR Cricket Pvt Ltd",
+      "type": "Owner"
+    },
+    {
+      "name": "Arun Jaitley Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "Gujarat Titans",
+      "type": "Team"
+    },
+    {
+      "name": "Shubman Gill",
+      "type": "Person"
+    },
+    {
+      "name": "Ashish Nehra",
+      "type": "Person"
+    },
+    {
+      "name": "Torrent Gujarat Titans Private Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "Narendra Modi Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "2022",
+      "type": "Season"
+    },
+    {
+      "name": "Kolkata Knight Riders",
+      "type": "Team"
+    },
+    {
+      "name": "Ben Stokes",
+      "type": "Person"
+    },
+    {
+      "name": "Abhishek Nayar",
+      "type": "Person"
+    },
+    {
+      "name": "Knight Riders Sports Private Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "Eden Gardens",
+      "type": "Stadium"
+    },
+    {
+      "name": "2012",
+      "type": "Season"
+    },
+    {
+      "name": "2014",
+      "type": "Season"
+    },
+    {
+      "name": "2024",
+      "type": "Season"
+    },
+    {
+      "name": "Lucknow Super Giants",
+      "type": "Team"
+    },
+    {
+      "name": "Nicholas Pooran",
+      "type": "Person"
+    },
+    {
+      "name": "Justin Langer",
+      "type": "Person"
+    },
+    {
+      "name": "RPSG Sports Private Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "BRSABV Ekana Cricket Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "Mumbai Indians",
+      "type": "Team"
+    },
+    {
+      "name": "Rohit Sharma",
+      "type": "Person"
+    },
+    {
+      "name": "Kieron Pollard",
+      "type": "Person"
+    },
+    {
+      "name": "Indiawin Sports Pvt. Ltd.",
+      "type": "Owner"
+    },
+    {
+      "name": "Wankhede Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "2013",
+      "type": "Season"
+    },
+    {
+      "name": "2015",
+      "type": "Season"
+    },
+    {
+      "name": "2017",
+      "type": "Season"
+    },
+    {
+      "name": "2019",
+      "type": "Season"
+    },
+    {
+      "name": "2020",
+      "type": "Season"
+    },
+    {
+      "name": "Punjab Kings",
+      "type": "Team"
+    },
+    {
+      "name": "Shreyas Iyer",
+      "type": "Person"
+    },
+    {
+      "name": "Ricky Ponting",
+      "type": "Person"
+    },
+    {
+      "name": "K.P.H. Dream Cricket Private Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "New International Cricket Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "Rajasthan Royals",
+      "type": "Team"
+    },
+    {
+      "name": "Riyan Parag",
+      "type": "Person"
+    },
+    {
+      "name": "Kumar Sangakkara",
+      "type": "Person"
+    },
+    {
+      "name": "Royal Multisport Private Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "Sawai Mansingh Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "2008",
+      "type": "Season"
+    },
+    {
+      "name": "Royal Challengers Bengaluru",
+      "type": "Team"
+    },
+    {
+      "name": "Rajat Patidar",
+      "type": "Person"
+    },
+    {
+      "name": "Andy Flower",
+      "type": "Person"
+    },
+    {
+      "name": "Royal Challengers Sports Private Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "M. Chinnaswamy Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "2025",
+      "type": "Season"
+    },
+    {
+      "name": "2026",
+      "type": "Season"
+    },
+    {
+      "name": "Sunrisers Hyderabad",
+      "type": "Team"
+    },
+    {
+      "name": "Pat Cummins",
+      "type": "Person"
+    },
+    {
+      "name": "Daniel Vettori",
+      "type": "Person"
+    },
+    {
+      "name": "Sun TV Network Limited",
+      "type": "Owner"
+    },
+    {
+      "name": "Rajiv Gandhi Intl. Cricket Stadium",
+      "type": "Stadium"
+    },
+    {
+      "name": "2016",
+      "type": "Season"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Abhishek Nayar",
+      "relation": "COACH_OF",
+      "target": "Kolkata Knight Riders"
+    },
+    {
+      "source": "Andy Flower",
+      "relation": "COACH_OF",
+      "target": "Royal Challengers Bengaluru"
+    },
+    {
+      "source": "Ashish Nehra",
+      "relation": "COACH_OF",
+      "target": "Gujarat Titans"
+    },
+    {
+      "source": "Ben Stokes",
+      "relation": "CAPTAIN_OF",
+      "target": "Kolkata Knight Riders"
+    },
+    {
+      "source": "Chennai Super Kings",
+      "relation": "HOME_GROUND",
+      "target": "M. A. Chidambaram Stadium"
+    },
+    {
+      "source": "Chennai Super Kings",
+      "relation": "OWNED_BY",
+      "target": "Chennai Super Kings Cricket Limited"
+    },
+    {
+      "source": "Chennai Super Kings",
+      "relation": "WON",
+      "target": "2010"
+    },
+    {
+      "source": "Chennai Super Kings",
+      "relation": "WON",
+      "target": "2011"
+    },
+    {
+      "source": "Chennai Super Kings",
+      "relation": "WON",
+      "target": "2018"
+    },
+    {
+      "source": "Chennai Super Kings",
+      "relation": "WON",
+      "target": "2021"
+    },
+    {
+      "source": "Chennai Super Kings",
+      "relation": "WON",
+      "target": "2023"
+    },
+    {
+      "source": "Daniel Vettori",
+      "relation": "COACH_OF",
+      "target": "Sunrisers Hyderabad"
+    },
+    {
+      "source": "Deccan Chargers",
+      "relation": "WON",
+      "target": "2009"
+    },
+    {
+      "source": "Delhi Capitals",
+      "relation": "HOME_GROUND",
+      "target": "Arun Jaitley Stadium"
+    },
+    {
+      "source": "Delhi Capitals",
+      "relation": "OWNED_BY",
+      "target": "JSW GMR Cricket Pvt Ltd"
+    },
+    {
+      "source": "Gujarat Titans",
+      "relation": "HOME_GROUND",
+      "target": "Narendra Modi Stadium"
+    },
+    {
+      "source": "Gujarat Titans",
+      "relation": "OWNED_BY",
+      "target": "Torrent Gujarat Titans Private Limited"
+    },
+    {
+      "source": "Gujarat Titans",
+      "relation": "WON",
+      "target": "2022"
+    },
+    {
+      "source": "Justin Langer",
+      "relation": "COACH_OF",
+      "target": "Lucknow Super Giants"
+    },
+    {
+      "source": "KL Rahul",
+      "relation": "CAPTAIN_OF",
+      "target": "Delhi Capitals"
+    },
+    {
+      "source": "Kieron Pollard",
+      "relation": "COACH_OF",
+      "target": "Mumbai Indians"
+    },
+    {
+      "source": "Kolkata Knight Riders",
+      "relation": "HOME_GROUND",
+      "target": "Eden Gardens"
+    },
+    {
+      "source": "Kolkata Knight Riders",
+      "relation": "OWNED_BY",
+      "target": "Knight Riders Sports Private Limited"
+    },
+    {
+      "source": "Kolkata Knight Riders",
+      "relation": "WON",
+      "target": "2012"
+    },
+    {
+      "source": "Kolkata Knight Riders",
+      "relation": "WON",
+      "target": "2014"
+    },
+    {
+      "source": "Kolkata Knight Riders",
+      "relation": "WON",
+      "target": "2024"
+    },
+    {
+      "source": "Kumar Sangakkara",
+      "relation": "COACH_OF",
+      "target": "Rajasthan Royals"
+    },
+    {
+      "source": "Lucknow Super Giants",
+      "relation": "HOME_GROUND",
+      "target": "BRSABV Ekana Cricket Stadium"
+    },
+    {
+      "source": "Lucknow Super Giants",
+      "relation": "OWNED_BY",
+      "target": "RPSG Sports Private Limited"
+    },
+    {
+      "source": "Mumbai Indians",
+      "relation": "HOME_GROUND",
+      "target": "Wankhede Stadium"
+    },
+    {
+      "source": "Mumbai Indians",
+      "relation": "OWNED_BY",
+      "target": "Indiawin Sports Pvt. Ltd."
+    },
+    {
+      "source": "Mumbai Indians",
+      "relation": "WON",
+      "target": "2013"
+    },
+    {
+      "source": "Mumbai Indians",
+      "relation": "WON",
+      "target": "2015"
+    },
+    {
+      "source": "Mumbai Indians",
+      "relation": "WON",
+      "target": "2017"
+    },
+    {
+      "source": "Mumbai Indians",
+      "relation": "WON",
+      "target": "2019"
+    },
+    {
+      "source": "Mumbai Indians",
+      "relation": "WON",
+      "target": "2020"
+    },
+    {
+      "source": "Nicholas Pooran",
+      "relation": "CAPTAIN_OF",
+      "target": "Lucknow Super Giants"
+    },
+    {
+      "source": "Pat Cummins",
+      "relation": "CAPTAIN_OF",
+      "target": "Sunrisers Hyderabad"
+    },
+    {
+      "source": "Punjab Kings",
+      "relation": "HOME_GROUND",
+      "target": "New International Cricket Stadium"
+    },
+    {
+      "source": "Punjab Kings",
+      "relation": "OWNED_BY",
+      "target": "K.P.H. Dream Cricket Private Limited"
+    },
+    {
+      "source": "Rajasthan Royals",
+      "relation": "HOME_GROUND",
+      "target": "Sawai Mansingh Stadium"
+    },
+    {
+      "source": "Rajasthan Royals",
+      "relation": "OWNED_BY",
+      "target": "Royal Multisport Private Limited"
+    },
+    {
+      "source": "Rajasthan Royals",
+      "relation": "WON",
+      "target": "2008"
+    },
+    {
+      "source": "Rajat Patidar",
+      "relation": "CAPTAIN_OF",
+      "target": "Royal Challengers Bengaluru"
+    },
+    {
+      "source": "Ricky Ponting",
+      "relation": "COACH_OF",
+      "target": "Punjab Kings"
+    },
+    {
+      "source": "Riyan Parag",
+      "relation": "CAPTAIN_OF",
+      "target": "Rajasthan Royals"
+    },
+    {
+      "source": "Rohit Sharma",
+      "relation": "CAPTAIN_OF",
+      "target": "Mumbai Indians"
+    },
+    {
+      "source": "Royal Challengers Bengaluru",
+      "relation": "HOME_GROUND",
+      "target": "M. Chinnaswamy Stadium"
+    },
+    {
+      "source": "Royal Challengers Bengaluru",
+      "relation": "OWNED_BY",
+      "target": "Royal Challengers Sports Private Limited"
+    },
+    {
+      "source": "Royal Challengers Bengaluru",
+      "relation": "WON",
+      "target": "2025"
+    },
+    {
+      "source": "Royal Challengers Bengaluru",
+      "relation": "WON",
+      "target": "2026"
+    },
+    {
+      "source": "Ruturaj Gaikwad",
+      "relation": "CAPTAIN_OF",
+      "target": "Chennai Super Kings"
+    },
+    {
+      "source": "Shreyas Iyer",
+      "relation": "CAPTAIN_OF",
+      "target": "Punjab Kings"
+    },
+    {
+      "source": "Shubman Gill",
+      "relation": "CAPTAIN_OF",
+      "target": "Gujarat Titans"
+    },
+    {
+      "source": "Sourav Ganguly",
+      "relation": "COACH_OF",
+      "target": "Delhi Capitals"
+    },
+    {
+      "source": "Sunrisers Hyderabad",
+      "relation": "HOME_GROUND",
+      "target": "Rajiv Gandhi Intl. Cricket Stadium"
+    },
+    {
+      "source": "Sunrisers Hyderabad",
+      "relation": "OWNED_BY",
+      "target": "Sun TV Network Limited"
+    },
+    {
+      "source": "Sunrisers Hyderabad",
+      "relation": "WON",
+      "target": "2016"
+    },
+    {
+      "source": "Zaheer Khan",
+      "relation": "COACH_OF",
+      "target": "Chennai Super Kings"
+    }
+  ]
+}
